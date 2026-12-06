@@ -1,6 +1,6 @@
 {
   "source": "https://www.dhlottery.co.kr/lt645/selectPstLt645InfoNew.do",
-  "generatedAt": "2026-12-06T14:49:14.336Z",
+  "generatedAt": "2026-12-06T23:42:30.159Z",
   "latest": {
     "drawNo": 1253,
     "date": "2026-12-05",
@@ -4514,49 +4514,6 @@
           "winners": 2626598,
           "amount": 5000,
           "totalAmount": 13132990000
-        }
-      }
-    },
-    {
-      "drawNo": 1149,
-      "date": "2024-12-07",
-      "numbers": [
-        8,
-        15,
-        19,
-        21,
-        32,
-        36
-      ],
-      "bonusNumber": 38,
-      "firstPrizeWinners": 17,
-      "firstWinAmount": 1613380765,
-      "totalSales": 112146718000,
-      "ranks": {
-        "1등": {
-          "winners": 17,
-          "amount": 1613380765,
-          "totalAmount": 27427473005
-        },
-        "2등": {
-          "winners": 74,
-          "amount": 61773588,
-          "totalAmount": 4571245512
-        },
-        "3등": {
-          "winners": 2924,
-          "amount": 1563354,
-          "totalAmount": 4571247096
-        },
-        "4등": {
-          "winners": 145209,
-          "amount": 50000,
-          "totalAmount": 7260450000
-        },
-        "5등": {
-          "winners": 2448589,
-          "amount": 5000,
-          "totalAmount": 12242945000
         }
       }
     }
