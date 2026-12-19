@@ -1,50 +1,93 @@
 {
   "source": "https://www.dhlottery.co.kr/lt645/selectPstLt645InfoNew.do",
-  "generatedAt": "2026-12-19T11:10:42.361Z",
+  "generatedAt": "2026-12-19T16:11:31.018Z",
   "latest": {
-    "drawNo": 1254,
-    "date": "2026-12-12",
+    "drawNo": 1255,
+    "date": "2026-12-19",
     "numbers": [
-      24,
-      33,
-      36,
-      39,
-      41,
-      43
+      4,
+      14,
+      16,
+      23,
+      31,
+      45
     ],
-    "bonusNumber": 23,
-    "firstPrizeWinners": 20,
-    "firstWinAmount": 1465062394,
-    "totalSales": 118150581000,
+    "bonusNumber": 27,
+    "firstPrizeWinners": 14,
+    "firstWinAmount": 2038660849,
+    "totalSales": 118753945000,
     "ranks": {
       "1등": {
-        "winners": 20,
-        "amount": 1465062394,
-        "totalAmount": 29301247880
+        "winners": 14,
+        "amount": 2038660849,
+        "totalAmount": 28541251886
       },
       "2등": {
-        "winners": 74,
-        "amount": 65993802,
-        "totalAmount": 4883541348
+        "winners": 73,
+        "amount": 65162676,
+        "totalAmount": 4756875348
       },
       "3등": {
-        "winners": 3058,
-        "amount": 1596973,
-        "totalAmount": 4883543434
+        "winners": 3266,
+        "amount": 1456484,
+        "totalAmount": 4756876744
       },
       "4등": {
-        "winners": 148633,
+        "winners": 165982,
         "amount": 50000,
-        "totalAmount": 7431650000
+        "totalAmount": 8299100000
       },
       "5등": {
-        "winners": 2515062,
+        "winners": 2604574,
         "amount": 5000,
-        "totalAmount": 12575310000
+        "totalAmount": 13022870000
       }
     }
   },
   "results": [
+    {
+      "drawNo": 1255,
+      "date": "2026-12-19",
+      "numbers": [
+        4,
+        14,
+        16,
+        23,
+        31,
+        45
+      ],
+      "bonusNumber": 27,
+      "firstPrizeWinners": 14,
+      "firstWinAmount": 2038660849,
+      "totalSales": 118753945000,
+      "ranks": {
+        "1등": {
+          "winners": 14,
+          "amount": 2038660849,
+          "totalAmount": 28541251886
+        },
+        "2등": {
+          "winners": 73,
+          "amount": 65162676,
+          "totalAmount": 4756875348
+        },
+        "3등": {
+          "winners": 3266,
+          "amount": 1456484,
+          "totalAmount": 4756876744
+        },
+        "4등": {
+          "winners": 165982,
+          "amount": 50000,
+          "totalAmount": 8299100000
+        },
+        "5등": {
+          "winners": 2604574,
+          "amount": 5000,
+          "totalAmount": 13022870000
+        }
+      }
+    },
     {
       "drawNo": 1254,
       "date": "2026-12-12",
